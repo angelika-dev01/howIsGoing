@@ -1,0 +1,20 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Angelika",
+                "Email": "developmentsangelika@gmail.com"
+            }
+        ],
+        "Category": "Utilities",
+        "Description": "Rings a boxing bell every round hour. Click to toggle ON/OFF.",
+        "Icon": "cuckooalert-bell",
+        "Id": "org.angelika.cuckooalert",
+        "License": "MIT",
+        "Name": "Cuckoo Alert",
+        "Version": "1.0",
+        "Website": "https://github.com/angelika-dev01/cuckooAlert"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
