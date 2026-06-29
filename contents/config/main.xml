@@ -10,8 +10,14 @@
         <entry name="intervalMinutes" type="Int">
             <default>60</default>
         </entry>
+        <entry name="popupEnabled" type="Bool">
+            <default>true</default>
+        </entry>
         <entry name="soundVariant" type="String">
             <default>reverb</default>
+        </entry>
+        <entry name="saveFolder" type="String">
+            <default>~/howIsGoing</default>
         </entry>
     </group>
 </kcfg>

@@ -8,13 +8,13 @@
             }
         ],
         "Category": "Utilities",
-        "Description": "Rings a boxing bell every round hour. Click to toggle ON/OFF.",
-        "Icon": "cuckooalert-bell",
-        "Id": "org.angelika.cuckooalert",
+        "Description": "Prompts you to log your activity at set intervals. Records what you've been up to in a markdown journal.",
+        "Icon": "preferences-system-time",
+        "Id": "org.angelika.howisggoing",
         "License": "MIT",
-        "Name": "Cuckoo Alert",
+        "Name": "How Is Going",
         "Version": "1.0",
-        "Website": "https://github.com/angelika-dev01/cuckooAlert"
+        "Website": "https://github.com/angelika-dev01/howIsGoing"
     },
     "X-Plasma-API-Minimum-Version": "6.0"
 }
